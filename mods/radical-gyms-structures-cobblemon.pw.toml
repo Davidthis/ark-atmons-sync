@@ -1,0 +1,13 @@
+name = "Radical Gyms & Structures [Cobblemon]"
+filename = "Radical Gyms  Structures - RGS.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "67b4f2175aa45e2e2d96987db7541a97413f861a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8818891
+project-id = 1402174

@@ -1,0 +1,13 @@
+name = "Asymmetric Battles API"
+filename = "asymmetricbattles-neoforge-1.5.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e71d78493e45d9922d0fb4af071aedd7936176e6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9807398
+project-id = 1717490

@@ -1,0 +1,13 @@
+name = "All The Mons - Coremod (this is not the modpack you are looking for)"
+filename = "allthemons-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9dfccd9c9c106f7328ba3ebaa8f02c95c828f213"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9827876
+project-id = 1361840

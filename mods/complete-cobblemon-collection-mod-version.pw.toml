@@ -1,0 +1,13 @@
+name = "Complete Cobblemon Collection Mod Version"
+filename = "modccc-1.8.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b48f4146d5eaa18f5785c0388ec6af7c876dc7d9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9506418
+project-id = 1447622

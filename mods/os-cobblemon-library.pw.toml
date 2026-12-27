@@ -1,0 +1,13 @@
+name = "OS Cobblemon Library"
+filename = "os-cobblemon-library-neoforge-1.7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "498003e1be5d47bf20635106cf2d743bc8d5ca4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9803832
+project-id = 1698981

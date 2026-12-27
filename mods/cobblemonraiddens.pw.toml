@@ -1,0 +1,13 @@
+name = "Cobblemon Raid Dens"
+filename = "cobblemonraiddens-neoforge-0.14.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "216678c0641150ef794ce6951fd8e398eaaa3653"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9807498
+project-id = 1349231

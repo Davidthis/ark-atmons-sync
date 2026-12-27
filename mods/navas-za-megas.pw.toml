@@ -1,0 +1,13 @@
+name = "Navas ZA Megas"
+filename = "zamega-neoforge-1.8.2+1.8.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5ba8ada9382dba1fe07d56e609db69dbb6cd6ed2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9153742
+project-id = 1452045

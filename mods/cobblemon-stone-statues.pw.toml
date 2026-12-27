@@ -1,0 +1,13 @@
+name = "Cobblemon Stone Statues"
+filename = "cobblemonstonestatues-neoforge-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5236c2e318f99ab1b0b38897ac848aae7f55627b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8329116
+project-id = 1587450

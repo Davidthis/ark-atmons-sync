@@ -1,0 +1,13 @@
+name = "Cobblemon Safari"
+filename = "cobblemon_safari-neoforge-1.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b72d824f944465b73c7115ccbc34385d34086b9f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9574189
+project-id = 1719274

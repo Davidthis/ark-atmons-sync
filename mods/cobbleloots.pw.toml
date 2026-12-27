@@ -1,0 +1,13 @@
+name = "Cobbleloots: Loot Balls and More!"
+filename = "cobbleloots-neoforge-1.21.1-2.5.0-alpha.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "65cdf101f3e7e7cfb501931a7ceca47307179ae8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9772211
+project-id = 1037611

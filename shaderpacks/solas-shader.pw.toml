@@ -1,0 +1,13 @@
+name = "Solas Shader"
+filename = "Solas-Shader-V3.10.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "534929871c21c286619e15e3eecc5b6a8ebcd8ce"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10473712
+project-id = 678384

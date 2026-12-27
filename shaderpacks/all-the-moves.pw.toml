@@ -1,0 +1,13 @@
+name = "All The Moves (Cobblemon)"
+filename = "All-the-Moves-1.2.0.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "60a4aee62484d53178a72fc328ac24dc2481f2fc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9718706
+project-id = 1707811

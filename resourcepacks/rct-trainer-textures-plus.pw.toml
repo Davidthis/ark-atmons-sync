@@ -1,0 +1,13 @@
+name = "Radical Cobblemon Trainer Textures Plus"
+filename = "RCT Trainers+ [1.7] v2.2.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "059b2585974230def7253a7384ce45a0b4568abd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8642626
+project-id = 1118199
