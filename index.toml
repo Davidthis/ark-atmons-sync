@@ -62,7 +62,7 @@ metafile = true
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
-hash = "03546701d78098063c8a5692224a39f2e501fef0e7303b8fdda7f331fe4e81ab"
+hash = "bb44d1ac3aedc014cf14482b585ad4a0338bb0f7e2896d85609c764c79397022"
 metafile = true
 
 [[files]]
@@ -472,7 +472,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleworkers.pw.toml"
-hash = "7404cd0900886e177d32b7438c899f9d2ed1e0f43651b9e3a5c14afb03e90bf1"
+hash = "ef0effed9e21a2b31bf727a8b06fb8a4861140dd1aca05525b1fd310b0b5b685"
 metafile = true
 
 [[files]]
@@ -907,7 +907,7 @@ metafile = true
 
 [[files]]
 file = "mods/get-it-together-drops.pw.toml"
-hash = "6740e4eb23d0794780ac4b1da2665a97bc200ba1193d156de687bc5520553035"
+hash = "2b527d9cc1b1b919deae4a829f39c71b447a5012332809ade812971eae06bf7d"
 metafile = true
 
 [[files]]
@@ -962,7 +962,7 @@ metafile = true
 
 [[files]]
 file = "mods/im-fast.pw.toml"
-hash = "db855c14c23d00c5283a5cef931809a11fcacbdac789fc7240e66d6f6bb0f060"
+hash = "07fa2e0f96d91ea3cb6859c58c2f3738b4a64a7f5e3e050d5e44f4a1809ea7cb"
 metafile = true
 
 [[files]]
@@ -982,7 +982,7 @@ metafile = true
 
 [[files]]
 file = "mods/in-control.pw.toml"
-hash = "a360e4bfea1c7cded937ec7a713d4bc86f59353be772d4a47976a03bf263e38d"
+hash = "d24d01bc01bb095d47c905a778ebe27d14a568cd9e39e63a614b1223b33a7254"
 metafile = true
 
 [[files]]
@@ -1152,7 +1152,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "f805192d2c942075859ce5c11ca9b93346a44476b2b610849d65dd18f59fa0b8"
+hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
 metafile = true
 
 [[files]]
@@ -1702,7 +1702,7 @@ metafile = true
 
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
-hash = "1750accdb22cbf37b190c654f5d0b2cb81c2bfd4683cc78cc68cc01712689ebf"
+hash = "1a610a4a75169fbebeece88a8e611fa0ad432b8661754a519166b23a6d643e36"
 metafile = true
 
 [[files]]
@@ -1907,7 +1907,7 @@ metafile = true
 
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
-hash = "8fa00971e9caf1178519658605d56876afd451bcdb68c47180447346c03433b6"
+hash = "666de5e89e4537b9b758d642952efbd67c25d9d3a88a6ebd481962508851d001"
 metafile = true
 
 [[files]]
@@ -1952,22 +1952,22 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-better-dungeons-neoforge.pw.toml"
-hash = "4a0c894c217e04be2824448c3e83dc6b2c4d0af7f1503bce4117ec6f3047c408"
+hash = "c79a58526fab23bdac3e652a1696cb603fc94197c1173ebe48743659ee5656a5"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-end-island-neoforge.pw.toml"
-hash = "654ba655de71cb2fcc9c5200315b4de19613343109a034d2fc8ebd72ffbf9b03"
+hash = "37417dc78726d2d6c01da523ef791c73ce752bb163965270ecec29ee1af54a0d"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-mineshafts-neoforge.pw.toml"
-hash = "e365f1d0ae8a79372a5da540ab5c637936b7c42557f597d4ab388f113ffe6072"
+hash = "1c259e63d4a4a1f2b05eb7e68c8007f92274d2a012e951efdd8958c08985d315"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-strongholds-neoforge.pw.toml"
-hash = "2a157abe526a5e4750b3ac2a89994a8c253ea4739c4afd3307c72bddfb2af336"
+hash = "1dbfc17c73001270c3c1f60c02cd72b3f5652ff02557a5f0586fd638a083cd36"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 name = "AI Improvements: Performance Tuning"
 filename = "AI-Improvements-1.21-0.5.3.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

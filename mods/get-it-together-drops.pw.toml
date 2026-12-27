@@ -1,6 +1,6 @@
 name = "Get It Together, Drops!"
 filename = "getittogetherdrops-neoforge-1.21.5-1.4.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"
