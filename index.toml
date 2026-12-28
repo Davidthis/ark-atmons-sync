@@ -962,7 +962,7 @@ metafile = true
 
 [[files]]
 file = "mods/im-fast.pw.toml"
-hash = "07fa2e0f96d91ea3cb6859c58c2f3738b4a64a7f5e3e050d5e44f4a1809ea7cb"
+hash = "c0f2e712208ffe70cc8bbe9a9d0c104a7a91390667acfd0fbdd80e824ea7a141"
 metafile = true
 
 [[files]]

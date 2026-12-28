@@ -1,12 +1,12 @@
 name = "Ark ATMons"
 author = "Ark (base: All the Mons 2.2.1, ATMTeam)"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d670984338a5def6109e26b1318ed030290ce1a10cac4220bac51cf8191bb4ed"
+hash = "a5fe8074dca84f790fbce766f2bb0256e744d1fd60bbac949c36d960f8292666"
 
 [versions]
 minecraft = "1.21.1"

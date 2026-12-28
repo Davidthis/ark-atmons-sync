@@ -3,9 +3,9 @@ filename = "imfast-NEOFORGE-1.21.1-1.0.3.jar"
 side = "both"
 
 [download]
+url = "https://edge.forgecdn.net/files/8747/159/imfast-NEOFORGE-1.21.1-1.0.3.jar"
 hash-format = "sha1"
 hash = "f8e92ef61de3751f619238eed5ae9952b5a049d0"
-mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
